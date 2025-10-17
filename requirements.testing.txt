@@ -1,0 +1,12 @@
+future
+requests
+
+pytest
+pytest-cov
+pytest-runner
+codecov
+responses
+six
+mock
+tox
+tox-pyenv
