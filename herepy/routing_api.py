@@ -50,8 +50,10 @@ class RoutingApi(HEREApi):
         return mode_values
 
     @classmethod
+    @classmethod
     def __array_to_waypoint(cls, waypoint_a):
-        return str.format('geo!{0},{1}', waypoint_a[0], waypoint_a[1])
+        """TODO: Implement this function"""
+        return f"{waypoint_a[0]},{waypoint_a[1]}"
 
     def _route(self, waypoint_a, waypoint_b, modes=None, departure=None, arrival=None):
         if isinstance(waypoint_a, str):
